@@ -9,7 +9,15 @@ import { Switch } from "../components/ui/switch";
 import { Label } from "../components/ui/label";
 import { ScrollArea } from "../components/ui/scroll-area";
 import { MessageSquare, Send, Loader2, User, Bot, RefreshCw, AlertTriangle, FileText } from "lucide-react";
-import { v4 as uuidv4 } from "uuid";
+
+// Simple UUID v4 implementation
+function uuidv4() {
+  return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
+    const r = Math.random() * 16 | 0;
+    const v = c === 'x' ? r : (r & 0x3 | 0x8);
+    return v.toString(16);
+  });
+}
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 
