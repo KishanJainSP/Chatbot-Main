@@ -1,34 +1,145 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
-}
-
-.App-header {
-    background-color: #0f0f10;
+/* Additional App Styles */
+.App {
     min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
 }
 
-.App-link {
-    color: #61dafb;
+/* Custom Progress Bar */
+.progress-indicator {
+    height: 8px;
+    border-radius: 4px;
+    background: linear-gradient(to right, var(--color) var(--value), transparent var(--value));
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
+/* Chat message styles */
+.chat-message pre {
+    background: #1e293b;
+    padding: 12px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 8px 0;
+}
+
+.chat-message code {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.875rem;
+}
+
+/* Heatmap overlay animation */
+@keyframes heatmap-pulse {
+    0%, 100% {
+        opacity: 0.8;
     }
-    to {
-        transform: rotate(360deg);
+    50% {
+        opacity: 1;
     }
+}
+
+.heatmap-overlay {
+    animation: heatmap-pulse 2s ease-in-out infinite;
+}
+
+/* Risk score gauge */
+.risk-gauge {
+    position: relative;
+    width: 120px;
+    height: 60px;
+    overflow: hidden;
+}
+
+.risk-gauge::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 120px;
+    border-radius: 120px 120px 0 0;
+    background: conic-gradient(
+        from 180deg,
+        #34d399 0deg 60deg,
+        #fbbf24 60deg 120deg,
+        #f87171 120deg 180deg
+    );
+}
+
+/* Skeleton loading */
+@keyframes skeleton-loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+.skeleton {
+    background: linear-gradient(
+        90deg,
+        #1e293b 0%,
+        #334155 50%,
+        #1e293b 100%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s ease-in-out infinite;
+}
+
+/* Toast notification overrides */
+[data-sonner-toast] {
+    font-family: 'IBM Plex Sans', sans-serif;
+}
+
+/* Scrollbar for chat */
+.chat-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.chat-scroll::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 3px;
+}
+
+/* Medical disclaimer highlight */
+.disclaimer-highlight {
+    position: relative;
+    padding-left: 16px;
+}
+
+.disclaimer-highlight::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, #fbbf24, #f59e0b);
+    border-radius: 2px;
+}
+
+/* Grid pattern background for cards */
+.medical-grid-bg {
+    background-image: 
+        linear-gradient(rgba(30, 41, 59, 0.5) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(30, 41, 59, 0.5) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+/* Glow effect for active elements */
+.glow-blue {
+    box-shadow: 0 0 20px -5px rgba(59, 130, 246, 0.3);
+}
+
+.glow-emerald {
+    box-shadow: 0 0 20px -5px rgba(52, 211, 153, 0.3);
+}
+
+.glow-amber {
+    box-shadow: 0 0 20px -5px rgba(251, 191, 36, 0.3);
+}
+
+.glow-red {
+    box-shadow: 0 0 20px -5px rgba(248, 113, 113, 0.3);
 }
