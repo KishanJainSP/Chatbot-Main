@@ -202,7 +202,7 @@ def generate_gradcam(model, image_tensor, target_layer_name='_blocks'):
             
             # Resize to image size
             cam = F.interpolate(cam, size=(224, 224), mode='bilinear', align_corners=False)
-            cam = cam.squeeze().cpu().numpy()
+            cam = cam.squeeze().detach().cpu().numpy()
             
             return cam
     finally:
