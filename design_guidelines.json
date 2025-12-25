@@ -1,0 +1,135 @@
+{
+  "identity": {
+    "name": "E1: The Anti-AI Designer",
+    "mission": "Create a Medical AI Chatbot that feels like a high-end clinical instrument—precise, dark, and trustworthy. Avoid generic 'SaaS Blue' templates.",
+    "principles": [
+      "Fusion: Clinical Precision x Cyberpunk HUD",
+      "Emotion: Trust, Clarity, Calm in Chaos",
+      "Content: Data is the hero; UI is the frame",
+      "Contrast: High-contrast data against deep slate backgrounds"
+    ]
+  },
+  "typography": {
+    "primary_font": "Manrope",
+    "secondary_font": "IBM Plex Sans",
+    "usage": {
+      "headings": "Manrope, font-semibold or font-bold, tracking-tight",
+      "body": "IBM Plex Sans, font-normal, leading-relaxed",
+      "data_display": "IBM Plex Sans, font-mono variant or tabular-nums for numbers",
+      "labels": "IBM Plex Sans, uppercase, tracking-widest, text-xs, font-medium"
+    },
+    "scale": {
+      "h1": "text-4xl md:text-5xl lg:text-6xl",
+      "h2": "text-3xl md:text-4xl",
+      "h3": "text-2xl md:text-3xl",
+      "body": "text-base",
+      "small": "text-sm",
+      "tiny": "text-xs"
+    }
+  },
+  "colors": {
+    "palette_name": "Clinical Deep Slate",
+    "mode": "dark",
+    "backgrounds": {
+      "app_bg": "bg-slate-950",
+      "card_bg": "bg-slate-900/50",
+      "panel_bg": "bg-slate-900",
+      "sidebar_bg": "bg-slate-950/95"
+    },
+    "text": {
+      "primary": "text-slate-50",
+      "secondary": "text-slate-400",
+      "muted": "text-slate-600",
+      "accent": "text-blue-400"
+    },
+    "borders": {
+      "subtle": "border-slate-800",
+      "active": "border-blue-500/50",
+      "highlight": "border-blue-400"
+    },
+    "semantic": {
+      "primary": "bg-blue-600 hover:bg-blue-500 text-white",
+      "secondary": "bg-slate-800 hover:bg-slate-700 text-slate-200",
+      "destructive": "bg-red-900/20 text-red-400 border border-red-900/50",
+      "success": "text-emerald-400",
+      "warning": "text-amber-400",
+      "info": "text-blue-400"
+    },
+    "gradients": {
+      "subtle_glow": "bg-gradient-to-b from-blue-500/5 to-transparent",
+      "active_border": "bg-gradient-to-r from-blue-500 to-cyan-400"
+    }
+  },
+  "layout": {
+    "grid_system": "The Control Room Grid",
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "item_gap": "gap-4 md:gap-6",
+      "section_gap": "gap-12"
+    },
+    "patterns": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "sidebar_layout": "flex h-screen overflow-hidden",
+      "card_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+    },
+    "rules": [
+      "Always use 'container mx-auto' for main content wrappers",
+      "Use 'h-full' on cards to ensure equal height in grids",
+      "Sidebar should be fixed width (w-64) on desktop, collapsible on mobile"
+    ]
+  },
+  "components": {
+    "library": "shadcn/ui",
+    "customization_rules": {
+      "Card": "rounded-xl border-slate-800 bg-slate-900/50 backdrop-blur-sm shadow-none hover:border-slate-700 transition-colors",
+      "Button": "rounded-lg font-medium tracking-wide shadow-sm hover:shadow-md transition-all active:scale-95",
+      "Input": "bg-slate-950 border-slate-800 focus:border-blue-500 focus:ring-1 focus:ring-blue-500/20 rounded-lg",
+      "Badge": "rounded-full px-3 py-0.5 text-xs font-semibold tracking-wide uppercase",
+      "Dialog": "bg-slate-950 border-slate-800 sm:rounded-xl"
+    },
+    "specific_overrides": [
+      "Override 'h-9' in TabsList to 'h-auto p-1'",
+      "Use 'sonner' for all toast notifications",
+      "Use 'lucide-react' for icons"
+    ]
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-slate-950/70 border-b border-white/5",
+    "grid_borders": "divide-y divide-slate-800 border-slate-800",
+    "glow_effects": "shadow-[0_0_20px_-5px_rgba(59,130,246,0.15)]",
+    "micro_interactions": "hover:translate-y-[-2px] transition-transform duration-200"
+  },
+  "assets": {
+    "icons": "lucide-react",
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1581595220921-eec2071e5159?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwzfHxmdXR1cmlzdGljJTIwbWVkaWNhbCUyMGludGVyZmFjZSUyMGh1ZHxlbnwwfHx8fDE3NjY2NDcyMTl8MA&ixlib=rb-4.1.0&q=85",
+      "doctor_analysis": "https://images.unsplash.com/photo-1631563020941-c0c6bc534b8e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxmdXR1cmlzdGljJTIwbWVkaWNhbCUyMGludGVyZmFjZSUyMGh1ZHxlbnwwfHx8fDE3NjY2NDcyMTl8MA&ixlib=rb-4.1.0&q=85",
+      "mri_scan": "https://images.unsplash.com/photo-1630160163869-bb8178ade8dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwbXJpJTIwc2NhbiUyMGJyYWluJTIwYmx1ZXxlbnwwfHx8fDE3NjY2NDcyMTd8MA&ixlib=rb-4.1.0&q=85",
+      "hud_interface": "https://images.unsplash.com/photo-1747224317356-6dd1a4a078fd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwyfHxmdXR1cmlzdGljJTIwbWVkaWNhbCUyMGludGVyZmFjZSUyMGh1ZHxlbnwwfHx8fDE3NjY2NDcyMTl8MA&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'lucide-react', 'recharts', 'framer-motion', 'clsx', 'tailwind-merge' if not present.",
+    "2. THEME: Update 'tailwind.config.js' to use the 'Clinical Deep Slate' palette. Ensure 'darkMode' is set to 'class'.",
+    "3. FONTS: Import 'Manrope' and 'IBM Plex Sans' from Google Fonts in 'index.css'.",
+    "4. LAYOUT: Build the 'DashboardLayout' component first using the Sidebar pattern.",
+    "5. COMPONENTS: Customize Shadcn components (Card, Button, Input) to match the 'customization_rules'. Do not use default styles.",
+    "6. CHARTS: Use 'recharts' for the Risk Score and Analytics. Style them to match the dark theme (no white backgrounds).",
+    "7. ACCESSIBILITY: Ensure all text meets WCAG AA contrast ratios against the dark background. Use 'data-testid' on all interactive elements.",
+    "8. MOCK DATA: Create realistic medical data (patient names, IDs, risk scores) for the UI. Do not use 'Lorem Ipsum'."
+  ],
+  "universal_guidelines": {
+    "do_not": [
+      "Do not use gradients for text.",
+      "Do not use pure black (#000000) for backgrounds.",
+      "Do not use 'Inter' font.",
+      "Do not center text in data tables."
+    ],
+    "must_do": [
+      "Use 'backdrop-blur' for overlays.",
+      "Use 'tabular-nums' for all numerical data.",
+      "Add tooltips to all icon-only buttons.",
+      "Handle loading states with skeletons, not spinners."
+    ]
+  }
+}
