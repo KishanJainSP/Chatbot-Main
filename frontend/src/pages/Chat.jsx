@@ -151,7 +151,6 @@ export default function Chat() {
                 <SelectValue placeholder="Select patient for context (optional)" />
               </SelectTrigger>
               <SelectContent className="bg-slate-900 border-slate-800">
-                <SelectItem value="">No patient selected</SelectItem>
                 {patients.map((patient) => (
                   <SelectItem key={patient.id} value={patient.id}>
                     {patient.name} ({patient.anonymous_id})
